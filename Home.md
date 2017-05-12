@@ -1,3 +1,3 @@
-#Welcome to the Orion wiki!
+# Welcome to the Orion wiki!
 
 _Soon ™_
