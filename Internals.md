@@ -16,6 +16,8 @@ Bootstrap invokes LegacyLauncher to proceed to step 2
 
 In this step, logger gets initialized (*@mikroskeem yells at CraftBukkit authors*) and mixins get set up.
 
+Tweak class deals with mods (**NOTE:** Coremods can not touch game in any other way than bytecode modifying (transformers etc.), use plugins if you want to modify game)
+
 After that CraftBukkit jar's `main(String[] args)` will be called.
 
 ## Step 3: Server start
