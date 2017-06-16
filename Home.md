@@ -2,8 +2,7 @@
 
 _Soon ™_
 
-## Links
-[API](Orion-API)
+Major work in progress to separate custom API from mod loader base
 
 ## Contact
 
