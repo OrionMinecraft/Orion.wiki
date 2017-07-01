@@ -1,5 +1,7 @@
 # API
 
+# Obsolete section. It's here for historical purposes right now.
+
 **Orion API is not stable yet. Expect massive changes and many headaches.**
 
 Repository contains sources & javadoc jar as well
