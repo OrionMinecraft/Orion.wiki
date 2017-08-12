@@ -2,6 +2,9 @@
 
 _Soon ™_
 
+## Internals
+I have little description of [Orion internals here](Internals).
+
 ## Contact
 
 See my [homepage](https://mikroskeem.eu) or hop into `irc.spi.gt#mikroskeem`.
