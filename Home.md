@@ -1,6 +1,7 @@
 # Welcome to the Orion wiki!
 
-_Soon ™_
+## API
+See [this](Orion-API) or [example mod](https://github.com/OrionMinecraft/ExampleMod)
 
 ## Internals
 I have little description of [Orion internals here](Internals).
