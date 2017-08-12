@@ -9,11 +9,6 @@ repositories {
         url = 'https://repo.wut.ee/repository/mikroskeem-repo'
     }
 }
-
-dependencies {
-    compileOnly group: 'com.destroystokyo.paper', name: 'paper', version: '1.12-R0.1-SNAPSHOT'
-    compileOnly group: 'eu.mikroskeem', name: 'orion.api', version: '0.0.1'
-}
 ```
 
 Maven:
@@ -24,7 +19,19 @@ Maven:
         <url>https://repo.wut.ee/repository/mikroskeem-repo/</url>
     </repository>
 </repositories>
+```
 
+## Dependency
+Gradle:
+```groovy
+dependencies {
+    compileOnly group: 'com.destroystokyo.paper', name: 'paper', version: '1.12-R0.1-SNAPSHOT'
+    compileOnly group: 'eu.mikroskeem', name: 'orion.api', version: '0.0.1'
+}
+```
+
+Maven:
+```xml
 <dependencies>
     <!-- Note: `./paper j` and `mvn install` in Paper-Server directory -->
     <dependency>
@@ -42,19 +49,4 @@ Maven:
         <scope>provided</scope>
     </dependency>
 </dependencies>
-```
-
-## Dependency
-Gradle:
-```groovy
-compile 'eu.mikroskeem.orion:api:LATEST'
-```
-
-Maven:
-```xml
-<dependency>
-    <groupId>eu.mikroskeem.orion</groupId>
-    <artifactId>api</artifactId>
-    <version>LATEST</version>
-</dependency>
 ```
