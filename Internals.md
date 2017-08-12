@@ -20,7 +20,7 @@ Mod classes will be [scanned](https://github.com/OrionMinecraft/Orion/blob/maste
 
 Bytecode reading is used, because it is faster and to avoid loading the class (as you can not unload class from classloader later).
 
-### Mod resources
+#### Side note: Mod resources
 As all mods are loaded to LaunchClassLoader, this means resources cannot have same name (like in Bukkit plugins - `plugin.yml` in every jar file). I do not know which resource gets used when two jars provide same name resource.
 
 ### Step 2.2: Server launching
