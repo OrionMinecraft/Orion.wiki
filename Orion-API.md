@@ -1,5 +1,3 @@
-# Orion API
-
 Repository contains sources & javadoc jar as well
 
 ## Repository
