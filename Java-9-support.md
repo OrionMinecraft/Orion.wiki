@@ -12,4 +12,4 @@ Java HotSpot(TM) 64-Bit Server VM (build 9+181, mixed mode)
 Flags required to get Java start up with Orion:
 `--illegal-access=deny --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/jdk.internal.loader=ALL-UNNAMED`
 
-I must note that SpongeMixin [is not working with Java 9 yet](https://github.com/SpongePowered/Mixin/commit/b08f87e202a111a03e416a7a2480d622f33f2008#diff-ef4f617273266677b340ade76a13bb22R654).
+I must note that Mixin [is not working with Java 9 yet](https://github.com/SpongePowered/Mixin/commit/b08f87e202a111a03e416a7a2480d622f33f2008#diff-ef4f617273266677b340ade76a13bb22R654).
