@@ -37,7 +37,7 @@ Maven:
     <dependency>
         <groupId>com.destroystokyo.paper</groupId>
         <artifactId>paper</artifactId>
-        <version>1.12-R0.1-SNAPSHOT</version>
+        <version>1.12.2-R0.1-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 
@@ -45,7 +45,7 @@ Maven:
     <dependency>
         <groupId>eu.mikroskeem</groupId>
         <artifactId>orion.api</artifactId>
-        <version>0.0.1</version>
+        <version>0.0.2-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
