@@ -1,6 +1,6 @@
 # Java 9 support
 
-As Java 9 [is coming out in 4 days](http://www.java9countdown.xyz/) at the time of writing, I implemented initial Java 9 support in used libraries ([LegacyLauncher fork](https://github.com/OrionMinecraft/LegacyLauncher/commit/c9ee92c225451c7f24f6712c2bf149d8cb600fa3) and [Shuriken](https://github.com/mikroskeem/Shuriken/commit/54da2f6b92196a7f61349fe2fa14ccc411be871b)) and [Orion](https://github.com/OrionMinecraft/Orion/commit/0c2911dc911a4b373696dd706dc0308fb27c393e)
+As Java 9 is out at the time of writing, I implemented initial Java 9 support in used libraries ([LegacyLauncher fork](https://github.com/OrionMinecraft/LegacyLauncher/commit/c9ee92c225451c7f24f6712c2bf149d8cb600fa3) and [Shuriken](https://github.com/mikroskeem/Shuriken/commit/54da2f6b92196a7f61349fe2fa14ccc411be871b)) and [Orion](https://github.com/OrionMinecraft/Orion/commit/0c2911dc911a4b373696dd706dc0308fb27c393e)
 
 I used Java version:
 ```
