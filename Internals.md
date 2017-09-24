@@ -4,6 +4,8 @@ As Orion re-uses some ideas from other solutions (like Sponge, Forge and Glowsto
 
 ## Step 1: Server bootstrap
 
+Paperclip jar will be downloaded, and server jar will be obtained using small wrapper I wrote.
+
 As Orion Launcher tries to be as small as it can be, then it downloads [all required dependencies](https://github.com/OrionMinecraft/Orion/blob/master/OrionLauncher/src/main/java/eu/mikroskeem/orion/launcher/Bootstrap.java#L80) from Maven using [tiny client written by me](https://github.com/mikroskeem/PicoMaven).
 
 Libraries are loaded to system classloader.
