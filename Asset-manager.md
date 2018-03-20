@@ -4,6 +4,7 @@ As all mods are loaded to singe classloader, then it means that resources cannot
 
 ## Adding assets to own mod
 You must add assets to `/assets/<your mod id>/` in jar, e.g `resources` directory in your IDE should look like this:
+
 ![](https://i.imgur.com/Pm2m51v.png)
 
 Then you can access it using injected [AssetManager](https://github.com/OrionMinecraft/Orion/blob/master/OrionAPI/src/main/java/eu/mikroskeem/orion/api/asset/AssetManager.java) instance.
