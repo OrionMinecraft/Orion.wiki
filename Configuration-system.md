@@ -24,12 +24,18 @@ Mod class:
 public final class Foo {
     @Inject
     private ObjectConfigurationLoader<FooConfig> configurationLoader;
+
+    @Inject
+    private Logger logger;
     
     @Subscribe
     public void on(ModConstructEvent e) throws Exception {
-        // Load & save to load configuratio and then populate configuration file with new nodes (if not present in file)
+        // Load & save to load configuration and then populate configuration file with new nodes (if not present in file)
         configurationLoader.load();
         configurationLoader.save();
+
+        // Log message
+        logger.info(configurationLoader.getConfiguration().logMessage);
     }
 }
 ```
