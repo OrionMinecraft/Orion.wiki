@@ -3,6 +3,9 @@
 ## API
 See [this](Orion-API) or [example mod](https://github.com/OrionMinecraft/ExampleMod)
 
+## Mod assets
+See [Asset manager](Asset-manager)
+
 ## Configuration system
 Object mapping is fun, [this little documentation might help you get going](Configuration-system)
 
