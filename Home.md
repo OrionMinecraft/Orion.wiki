@@ -3,6 +3,9 @@
 ## API
 See [this](Orion-API) or [example mod](https://github.com/OrionMinecraft/ExampleMod)
 
+## Configuration system
+Object mapping is fun, [this little documentation might help you get going](Configuration-system)
+
 ## Internals
 I have little description of [Orion internals here](Internals).
 
