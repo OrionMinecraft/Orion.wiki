@@ -1,5 +1,9 @@
 # Cooking your own launcher like Orion
 
+Orion's idea is pretty much to load bytecode transformers (or mixins supported by Mixin library) from mod jars.
+
+This article shows how you can create your own simple launcher utilizing Mixin library (without obfuscation support) and few mixins
+
 ## Prerequisites
 
 - [Mixin](https://github.com/SpongePowered/Mixin)
@@ -80,8 +84,8 @@ public final class Bootstrap implements ITweaker {
 }
 ```
 
-## Step 3: defining Mixins
-See tutorial about Mixin in its wiki: https://github.com/SpongePowered/Mixin/wiki
+## Step 3: defining mixins
+See tutorial about Mixin library in its wiki: https://github.com/SpongePowered/Mixin/wiki
 
 ### Mixin json
 This json file assumes that mixin classes are in `eu.mikroskeem.helios.mod.mixins.inventory` package
@@ -100,6 +104,8 @@ This json file assumes that mixin classes are in `eu.mikroskeem.helios.mod.mixin
   ]
 }
 ```
+
+Mixin json file goes to jar root (e.g put it into `src/main/resources` directory in your jar)
 
 ## Step 4: configuring Gradle to set `Main-Class` attribute on your jar and create fat jar (without relocation)
 ```kotlin
