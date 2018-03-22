@@ -35,3 +35,5 @@ In this step, you see normal server startup. Except it utilizes modified classes
 
 ## Summary
 Orion is simple and consists from simple 3 steps! Nothing hard.
+
+_[Cooking your own clone? Look here](Cooking-your-own-launcher-like-Orion)_
