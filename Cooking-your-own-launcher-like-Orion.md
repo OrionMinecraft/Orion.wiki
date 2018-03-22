@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- [Mixin](https://github.com/SpongePowered/Mixin) (optional, but makes your life hella easier)
+- [Mixin](https://github.com/SpongePowered/Mixin)
 - [LegacyLauncher](https://github.com/OrionMinecraft/LegacyLauncher) [(or original version)](https://github.com/Mojang/LegacyLauncher)
 
 ## Step 1: Figure out what libraries you must include, and what is provided by target software
