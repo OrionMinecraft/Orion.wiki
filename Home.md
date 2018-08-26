@@ -1,5 +1,9 @@
 # Welcome to the Orion wiki!
 
+## Setting up the Orion
+
+See [Orion setup](Orion-setup)
+
 ## API
 See [this](Orion-API) or [example mod](https://github.com/OrionMinecraft/ExampleMod)
 
