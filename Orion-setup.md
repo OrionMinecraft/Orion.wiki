@@ -10,7 +10,10 @@ You need to clone the repository, using `git` (See [Git for Windows](https://git
 
 ### 1.2. Building it
 
-After you've cloned it, you need to build the source to get Orion ready. In Windows (assuming you have cmd or PowerShell open), you do `gradlew.bat build`, in Linux or Mac you do `./gradlew build` in terminal.
+After you've cloned it, you need to build the source to get Orion ready.
+
+In Windows (assuming you have cmd or PowerShell open), you do `gradlew.bat build`, in Linux or Mac you do `./gradlew build` in terminal.
+
 It might take a while and make your computer slow/heat up, but if everything goes right you can grab the launcher from `directory-you-cloned-the-orion/Orion/OrionLauncher/build/libs/OrionLauncher-x.x.x-all.jar` (where x.x.x stands for current project version).
 
 ## 2. Installation
