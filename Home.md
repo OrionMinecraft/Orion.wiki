@@ -2,7 +2,7 @@
 
 ## Setting up Orion
 
-See [Orion setup](Orion-setup)
+See [Orion setup](Setup)
 
 ## API
 See [this](Orion-API) or [example mod](https://github.com/OrionMinecraft/ExampleMod)
