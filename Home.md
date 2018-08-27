@@ -1,6 +1,6 @@
 # Welcome to the Orion wiki!
 
-## Setting up the Orion
+## Setting up Orion
 
 See [Orion setup](Orion-setup)
 
