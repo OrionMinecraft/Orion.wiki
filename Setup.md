@@ -24,5 +24,5 @@ Put Orion mixin mods there like you would put plugins in the `plugins` folder.
 ## 3. Enjoy
 Now you have installed Orion. As a server administrator you can use mods which others have written. Or, as a developer, you can create Mixin mods.
 
-###Tips
+### Tips
 **Automatic Paper server downloading:** If you delete `paperclip.jar` from the server directory, then OrionLauncher will download a new latest successful build from https://destroystokyo.com/ci/job/Paper/.
