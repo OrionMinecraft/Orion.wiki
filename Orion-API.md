@@ -2,12 +2,9 @@ Repository contains sources & javadoc jar as well
 
 ## Repository
 Gradle:
-```groovy
+```kotlin
 repositories {
-    maven {
-        name = 'mikroskeem-repo'
-        url = 'https://repo.wut.ee/repository/mikroskeem-repo'
-    }
+    maven("https://repo.wut.ee/repository/mikroskeem-repo")
 }
 ```
 
@@ -23,10 +20,10 @@ Maven:
 
 ## Dependency
 Gradle:
-```groovy
+```kts
 dependencies {
-    compileOnly group: 'com.destroystokyo.paper', name: 'paper', version: '1.12-R0.1-SNAPSHOT'
-    compileOnly group: 'eu.mikroskeem', name: 'orion.api', version: '0.0.1'
+    compileOnly("com.destroystokyo.paper:paper:1.13.2-R0.1-SNAPSHOT")
+    compileOnly("eu.mikroskeem:orion.api:0.0.4-SNAPSHOT")
 }
 ```
 
@@ -37,7 +34,7 @@ Maven:
     <dependency>
         <groupId>com.destroystokyo.paper</groupId>
         <artifactId>paper</artifactId>
-        <version>1.12.2-R0.1-SNAPSHOT</version>
+        <version>1.13.2-R0.1-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 
@@ -45,7 +42,7 @@ Maven:
     <dependency>
         <groupId>eu.mikroskeem</groupId>
         <artifactId>orion.api</artifactId>
-        <version>0.0.2-SNAPSHOT</version>
+        <version>0.0.4-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
