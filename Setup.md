@@ -1,7 +1,10 @@
 # Setting up Orion
 
-## 1. Building from source
-To get the jar you must build the project from source.
+## 1. Building from source or downloading from CI
+To get the jar you must build the project from source, or download
+it from [CodeMC CI](https://ci.codemc.org/job/Mikroskeem/job/Orion)
+
+If you are going to download prebuilt jar, feel free to skip to chapter 2
 
 ### 1.1. Downloading
 You need to clone the repository, using `git` (See [Git for Windows](https://git-scm.com/download/win), Linux and Mac users know what they have to do).
@@ -25,4 +28,4 @@ Put Orion mixin mods there like you would put plugins in the `plugins` folder.
 Now you have installed Orion. As a server administrator you can use mods which others have written. Or, as a developer, you can create Mixin mods.
 
 ### Tips
-**Automatic Paper server downloading:** If you delete `paperclip.jar` from the server directory, then OrionLauncher will download a new latest successful build from https://destroystokyo.com/ci/job/Paper/.
+**Automatic Paper server downloading:** If you delete `paperclip.jar` from the server directory, then OrionLauncher will download a new latest successful build from https://papermc.io/ci/job/Paper-1.13/
