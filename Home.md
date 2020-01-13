@@ -16,11 +16,11 @@ Object mapping is fun, [this little documentation might help you get going](Conf
 ## Internals
 I have little description of [Orion internals here](Internals).
 
-## Contact
+## Support
 
-See my [homepage](https://mikroskeem.eu) or hop into `irc.spi.gt#mikroskeem`.
+[Discord](https://discord.gg/KqqdgE7)
 
 ## Thanks to
-- [Rasmus Koit](https://t.me/rasmuskoit) for creating a logo for this project
+- [Rasmus Koit](https://github.com/rasmuskoit) for creating a logo for this project
 - [Sponge](https://github.com/SpongePowered) for answering to my few questions about mixin software
 - [minecrell](https://github.com/minecrell) for helping with LegacyLauncher and improving my Gradle knowledge/build scripts
