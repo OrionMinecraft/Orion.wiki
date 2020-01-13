@@ -33,7 +33,7 @@ ModInfo fooMod = orion.getMod("foo");
 AssetManager fooAssetManager = orion.getAssetManager().forMod(fooMod);
 
 InputStream configStream;
-if((configStream = fooAssetManager.getAsset("config.cfg")) == null) {
+if ((configStream = fooAssetManager.getAsset("config.cfg")) == null) {
     throw new IllegalStateException("Could not get asset 'config.cfg' from mod 'foo'!");
 }
 ```
