@@ -23,7 +23,7 @@ private Path configurationPath;
 assetManager.copyAsset(configurationPath, "config.cfg");
 ```
 
-To get other mod asset:
+To get other mods' assets:
 
 ```java
 @Inject
